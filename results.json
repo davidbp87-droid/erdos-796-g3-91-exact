@@ -1,0 +1,12 @@
+{
+  "problem": 796,
+  "sequence": "OEIS A401834",
+  "definition": "g3(n) = max |A|, A subset of {1..n}, every integer m has at most two representations m=a*b with a<b, a,b in A",
+  "exact_new": {"91": 67},
+  "witness_91": [1,2,3,5,7,8,9,11,13,17,19,23,25,27,28,29,31,32,33,37,39,40,41,43,44,46,47,49,50,51,52,53,54,55,57,58,59,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,84,85,86,87,89,90,91],
+  "lower_bound_92": 67,
+  "witness_92": [1,2,3,5,7,8,9,11,13,17,19,23,25,27,28,29,31,32,33,37,39,40,41,43,44,46,47,49,50,51,52,53,54,55,57,58,59,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,84,85,86,87,89,90,91],
+  "cited_prior": "g3(90)=66 (Aleznox, EPAD submission gwuwr5, reviewed 2026-12-26, PARTIAL; table g3(81..90)=60,61,62,62,63,64,65,65,66,66, building on Jude Wallis table to n=80 and Bendkule aiXiv:2612.03873 g3(66..75))",
+  "upper_bound_argument": "g3(n) <= g3(n-1)+1: delete n from an optimal A subset of [n]. Hence g3(91) <= 67 given cited g3(90)=66; witness gives g3(91)>=67.",
+  "not_claimed": "g3(92) exact (only 67<=g3(92)<=68); asymptotic question of #796 untouched; no prize (problem carries no prize in teorth database)."
+}
