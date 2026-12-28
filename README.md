@@ -18,8 +18,10 @@ two representations m = a·b with a < b and a,b ∈ A. This is OEIS A401834.
 - Also 67 ≤ g3(92) ≤ 68 (explicit 67-witness in `results.json`; upper bound
   again by the increment bound). g3(92) exact is **not** claimed: CP-SAT
   (pair-variable encoding, 4 workers, nice -n 10) and CaDiCaL SAT
-  (6-set clauses + sequential-counter cardinality) both returned UNKNOWN /
-  no verdict within 100 s at target 68 on 2026-12-28 under shared load.
+  (6-set clauses + sequential-counter cardinality) returned UNKNOWN /
+  no verdict at target 68 on 2026-12-28 under shared load; a longer
+  CP-SAT run (pair encoding, 4 workers, nice -n 10) also returned
+  UNKNOWN after 1400 s.
 
 ## Prior work cited (not ours)
 - OEIS A401834 (Seiichi Manyama, Nov 2026): exact terms to n = 65, a(65) = 50;
